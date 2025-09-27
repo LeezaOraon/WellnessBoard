@@ -1,16 +1,27 @@
-# React + Vite
+AI-Generated Wellness Recommendation Board
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive wellness application built with React + Vite that generates personalized, AI-powered health tips. Users can create a profile, explore recommendations, view detailed guidance, and save favorites for later.
 
-Currently, two official plugins are available:
+🚀 Setup
+# clone repo
+git clone https://github.com/LeezaOraon/WellnessBoard
+cd wellness-board
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# install dependencies
+npm install
 
-## React Compiler
+# run development server
+npm run dev
+# open http://localhost:5173
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+✨ Features
 
-## Expanding the ESLint configuration
+Profile capture (age, gender, goals)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+AI-styled generation of 5 personalized tips
+
+Detailed explanation with step-by-step guidance
+
+Save favorites locally (localStorage)
+
+Responsive design for web and mobile
